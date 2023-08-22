@@ -5,10 +5,10 @@
 
 
 ## Step 1: 建立 SN 清單
-set ::sn_list ""
-for {set i 1} {$i <= $::file_num} {incr i} {
-	set j [expr $i -1]
-	append ::sn_list "[lindex [string map {_ " "} [lindex $::file_list $j]] 0] "
-}
+``set ::sn_list ""``
+``for {set i 1} {$i <= $::file_num} {incr i} {``
+	``set j [expr $i -1]``
+	``append ::sn_list "[lindex [string map {_ " "} [lindex $::file_list $j]] 0] "``
+``}``
 
-set ::sn_num [llength $::sn_list]
+`set ::sn_num [llength $::sn_list]`
